@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-package exposiciones;
+package sebastianButton;
 
 import javax.swing.JOptionPane;
 
@@ -41,7 +41,6 @@ public class button extends javax.swing.JFrame {
         setBackground(new java.awt.Color(204, 204, 204));
 
         jLabel1.setFont(new java.awt.Font("Segoe Script", 1, 24)); // NOI18N
-        jLabel1.setForeground(new java.awt.Color(0, 0, 0));
         jLabel1.setText("Elija un tamaño de la Pizza");
 
         b1.setBackground(new java.awt.Color(204, 204, 204));
@@ -59,7 +58,6 @@ public class button extends javax.swing.JFrame {
         b3.setText("Grande");
 
         jButton1.setFont(new java.awt.Font("Dialog", 1, 12)); // NOI18N
-        jButton1.setForeground(new java.awt.Color(0, 0, 0));
         jButton1.setText("Calcular");
         jButton1.addActionListener(this::jButton1ActionPerformed);
 
